@@ -2,108 +2,101 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initiale=1.0">
     <title>世界一甘いお店</title>
     <link rel="stylesheet" href="test.css">
 </head>
-</html>
-
 <body>
+
+    <!--ヘッダーを作成-->
     <header>
         <h2>世界一甘いお店</h2>
     </header>
 
+    <!--CSSでデザインする-->
     <div class="container">
-    <main>
+
+    <!--ナビゲーションを作成-->
     <nav>
         <ul>
             <li><a href="#section1">トップ</a></li>
             <li><a href="#section2">新着情報</a></li>
-            <li><a href="#section3">おすすめのスイーツ</a></li>
+            <li><a href="#section3">おすすめスイーツ</a></li>
             <li><a href="#section4">お問い合わせ</a></li>
         </ul>
     </nav>
 
-    </main>
-    
-    <aside>
+    <main>
+        <!--表を作成-->
+        <div class="table">
         <section id="section4">
-            <table border="2">
+            <table border="4">
                 <tr>
-                    <td>お名前</td>
+                    <th>お名前</th>
                     <td>
-                    <input type="text" id="text" name="txet">
+                    <textarea name="text" cols="40" rows="1"></textarea>
                     </td>
                 </tr>
                 <tr>
-                <p>
-                <td>お近くのお店</td>
-                <td>
-                <select id="place" name="area">
-                    <option value="北海道・東北">北海道・東北</option>
-                    <option value="関東">関東</option>
-                    <option value="中部">中部</option>
-                    <option value="関西">関西</option>
-                    <option value="中国・四国">中国・四国</option>
-                    <option value="九州・沖縄">九州・沖縄</option>
-                </select>
-                </td>
-                </p>
-
-                    </td>
-                </tr>
-                <tr>
-                    <td>電話</td>
+                    <th>お近くのお店</th>
                     <td>
-                    <input type="text" id="text" name="txet" rows="40">
+                    <select id="place" name="area">
+                        <option value="北海道・東北">北海道・東北</option>
+                        <option value="関東">関東</option>
+                        <option value="中部">中部</option>
+                        <option value="関西">関西</option>
+                        <option value="中国・四国">中国・四国</option>
+                        <option value="九州・沖縄">九州・沖縄</option>
+                    </select>
                     </td>
                 </tr>
                 <tr>
-                    <td>電話番号</td>
+                    <th>電話</th>
                     <td>
-                    <input type="text" name="txet" rows="40">
+                    <textarea name="text" cols="40" rows="1"></textarea>
                     </td>
                 </tr>
                 <tr>
-                    <td>メールアドレス</td>
+                    <th>電話番号</th>
                     <td>
-                    <input type="email" id="email" name="email" rows="40">
+                    <textarea name="text" cols="40" rows="1"></textarea>
                     </td>
                 </tr>
                 <tr>
-                    <td>お問い合わせ種別</td>
+                    <th>メールアドレス</th>
                     <td>
-                    <input type="radio" name="review"> 商品について
-                    <input type="radio" name="review"> 従業員について
+                    <textarea name="text" cols="40" rows="1"></textarea>
                     </td>
                 </tr>
                 <tr>
-                    <td>お問い合わせ内容</td>   
+                    <th>お問い合わせ種別</th>
                     <td>
-                    <textarea cols="30" row="5" placeholder="詳細を入力してください" required></textarea>
+                        <input type="radio" name="review">商品について
+                        <input type="radio" name="review">従業員について
                     </td>
                 </tr>
-                
-                </tr>
                 <tr>
-                    <td></td>
+                    <th>お問い合わせ内容</th>
+                    <td>
+                        <textarea cols="30" rows="5" placeholder="詳細を入力してくだい" required></textarea>
+                    </td>
                 </tr>
-
+            </table>
         </section>
-        </aside>
-
+    
+    <!--送信ボタン-->
+    <div class="btn">
+    <button type="submit">送信</button>
+    
     </div>
+    </div>
+    </div>
+    
+    </main>
 
-        
-            
-
-                
-</table>
-<div class="form-button">
-<button type="submit">送信</button>
-</div>
-
-        
+    <!--フッターを作成-->
+    <footer>
+        <p>&copy; 2026 HTML step3test. All right reseved</p>
+    </footer>
 </body>
-
-</body>
+</html>
