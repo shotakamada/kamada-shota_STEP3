@@ -1,69 +1,81 @@
+/*全体の設定　*/
 body {
-    font-family: 'Courier New', Courier, monospace;
-    background-color: rgb(243, 134, 66);
-    color: #000;
-    line-height: 1.5;
+    font-family: "Yu Gothic", "Helvetica", "sans-serif";
+    background-color: #f7fbba;
+    color: rgb(12, 3, 71);
+    line-height: 1.6;
     margin: 0;
     padding: 0;
-    
-
-    main, section, header, footer, aside, nav {
-        padding: 20px;
-    }
+    height: 10px;
     
     
-header {
-    background-color: aqua;
-    color: blue;
-    text-align: center;
 }
 
-.container{
+/*ヘッダー*/
+header {
+    background-color: rgb(255, 0, 0);
+    color: rgb(29, 84, 247);
+    text-align: center;
+    margin: 0px;
+    padding-top: 10px;
+    height: 80px;
+    width: 800px;
+}
+
+.container {
     display: flex;
 }
-
-main {
-    background-color: rgb(238, 127, 207);
-    
-
-}
+/*ナビ（サイドバー）*/
 nav {
-    flex: 0 1 auto;
-    list-style: none;
-    height: 90%;
-    
+    background-color: rgb(83, 255, 129);
+    color: #000;
+    margin: 0;
+    padding: 0px;
+    height: 400px;
+    width: 200px;
 }
 
 nav ul {
-    padding: 5px 20px;
-    width: 100%;
+    padding: auto;
 }
 
 nav li {
-    margin-right: 10px;
+    margin-right: 4px;
+}
+
+nav a {
+    color: #000d73;
+}
+
+/*メイン*/
+main {
+    background-color: aqua;
+    margin: 0;
+    padding: 0px;
+    height: 400px;
+    width: 600px;
+    
+/*メインを真ん中に設定*/
+    display: grid;
+    place-items: center;
+    
 }
 
 
 button {
-    background-color: rgb(153, 237, 175);
-    color: #000;
     display: block;
     margin-left: auto;
     margin-top: 10px;
-
 }
 
-aside {
-    flex: 1 1 auto;
-    background-color: #f6f451;
-    height: 100%;
-
-}
-
+/*フッター*/
 footer {
-    background-color: aqua;
-    color: blue;
-
+    background-color: darkgrey;
+    text-align: center;
+    display: grid;
+    place-items: center;
+    margin: 0;
+    padding: 0px;
+    height: 50px;
+    width: 800px;
 }
-}
-
